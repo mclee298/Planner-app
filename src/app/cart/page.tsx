@@ -1,7 +1,7 @@
 // src/app/cart/page.tsx
 'use client';
 
-import Navbar from '../components/Navbar';
+
 import Link from 'next/link';
 import { useCart } from '../context/CartContext';
 
@@ -10,7 +10,7 @@ export default function CartPage() {
 
   return (
     <div className="min-h-screen bg-white flex flex-col text-gray-800">
-      <Navbar />
+     
 
       <main className="flex-1 max-w-4xl mx-auto px-6 py-12 w-full">
         <h1 className="text-3xl font-extrabold text-gray-900 mb-8 drop-shadow-sm">

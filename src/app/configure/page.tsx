@@ -2,7 +2,7 @@
 'use client';
 
 import { useState } from 'react';
-import Navbar from '../components/Navbar';
+
 import { PlannerConfiguration } from '../types/planner';
 import { useCart } from '../context/CartContext';
 import { useRouter } from 'next/navigation';
@@ -53,7 +53,7 @@ export default function ConfigurePage() {
 
   return (
     <div className="min-h-screen bg-white flex flex-col text-gray-800">
-      <Navbar />
+     
 
       <main className="flex-1 max-w-6xl mx-auto px-6 py-12 w-full">
         {/* Naslov i indikator koraka */}
