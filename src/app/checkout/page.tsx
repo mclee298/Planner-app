@@ -38,7 +38,7 @@ export default function CheckoutPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FFE5EC] flex flex-col text-gray-800">
+    <div className="min-h-screen bg-white flex flex-col text-gray-800">
       <Navbar />
 
       <main className="flex-1 max-w-4xl mx-auto px-6 py-12 w-full">
@@ -49,13 +49,13 @@ export default function CheckoutPage() {
         <div className="bg-white/80 backdrop-blur-md rounded-3xl p-8 shadow-sm border border-[#FFC2D1] space-y-8">
           
           {/* Prikaz ukupnog iznosa porudžbine pre naplate */}
-          <div className="bg-[#FFE5EC]/40 p-4 rounded-2xl border border-[#FFC2D1] flex justify-between items-center">
+          <div className="bg-white/40 p-4 rounded-2xl border border-[#FFC2D1] flex justify-between items-center">
             <span className="font-semibold text-gray-700">Ukupno za uplatu ({cart.length} planera):</span>
             <span className="text-xl font-extrabold text-[#FB6F92]">{totalAmount.toFixed(2)} €</span>
           </div>
 
           {/* Izbor načina kupovine (Gost vs Nalog) */}
-          <div className="flex bg-[#FFE5EC]/50 p-1.5 rounded-2xl border border-[#FFC2D1]">
+          <div className="flex bg-white/50 p-1.5 rounded-2xl border border-[#FFC2D1]">
             <button
               type="button"
               onClick={() => setIsGuest(true)}
@@ -73,7 +73,7 @@ export default function CheckoutPage() {
           </div>
 
           {!isGuest ? (
-            <div className="p-6 bg-[#FFE5EC]/30 rounded-2xl border border-[#FFC2D1] text-center space-y-3">
+            <div className="p-6 bg-white/30 rounded-2xl border border-[#FFC2D1] text-center space-y-3">
               <p className="text-sm text-gray-700">Prijavite se da bi se Vaši podaci automatski učitali iz profila.</p>
               <button 
                 type="button"

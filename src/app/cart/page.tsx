@@ -9,11 +9,11 @@ export default function CartPage() {
   const { cart, removeFromCart, totalAmount } = useCart();
 
   return (
-    <div className="min-h-screen bg-[#FFE5EC] flex flex-col text-gray-800">
+    <div className="min-h-screen bg-white flex flex-col text-gray-800">
       <Navbar />
 
       <main className="flex-1 max-w-4xl mx-auto px-6 py-12 w-full">
-        <h1 className="text-3xl font-extrabold text-[#FDFBF7] mb-8 drop-shadow-sm">
+        <h1 className="text-3xl font-extrabold text-gray-900 mb-8 drop-shadow-sm">
           Vaša korpa ({cart.length})
         </h1>
 

@@ -52,7 +52,7 @@ export default function ConfigurePage() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#FFE5EC] flex flex-col text-gray-800">
+    <div className="min-h-screen bg-white flex flex-col text-gray-800">
       <Navbar />
 
       <main className="flex-1 max-w-6xl mx-auto px-6 py-12 w-full">
@@ -84,7 +84,7 @@ export default function ConfigurePage() {
                   <button 
                     type="button"
                     onClick={() => setConfig({ ...config, size: 'A5' })}
-                    className={`p-5 rounded-2xl border-2 font-semibold text-left transition-all ${config.size === 'A5' ? 'border-[#FB6F92] bg-[#FFE5EC]/50 shadow-sm' : 'border-gray-200 bg-white hover:border-[#FFB3C6]'}`}
+                    className={`p-5 rounded-2xl border-2 font-semibold text-left transition-all ${config.size === 'A5' ? 'border-[#FB6F92] bg-white/50 shadow-sm' : 'border-gray-200 bg-white hover:border-[#FFB3C6]'}`}
                   >
                     <div className="font-bold text-gray-900">Format A5</div>
                     <div className="text-xs text-gray-500 mt-1">14.8 x 21 cm (Idealno za tašnu)</div>
@@ -92,7 +92,7 @@ export default function ConfigurePage() {
                   <button 
                     type="button"
                     onClick={() => setConfig({ ...config, size: 'A4' })}
-                    className={`p-5 rounded-2xl border-2 font-semibold text-left transition-all ${config.size === 'A4' ? 'border-[#FB6F92] bg-[#FFE5EC]/50 shadow-sm' : 'border-gray-200 bg-white hover:border-[#FFB3C6]'}`}
+                    className={`p-5 rounded-2xl border-2 font-semibold text-left transition-all ${config.size === 'A4' ? 'border-[#FB6F92] bg-white/50 shadow-sm' : 'border-gray-200 bg-white hover:border-[#FFB3C6]'}`}
                   >
                     <div className="font-bold text-gray-900">Format A4</div>
                     <div className="text-xs text-gray-500 mt-1">21 x 29.7 cm (Veliki radni prostor)</div>
@@ -142,9 +142,9 @@ export default function ConfigurePage() {
                   {/* Nedeljni raspored kartica */}
                   <div 
                     onClick={() => setConfig({ ...config, layout: 'weekly' })}
-                    className={`p-5 rounded-2xl border-2 cursor-pointer transition-all ${config.layout === 'weekly' ? 'border-[#FB6F92] bg-[#FFE5EC]/50 shadow-sm' : 'border-gray-200 bg-white hover:border-[#FFB3C6]'}`}
+                    className={`p-5 rounded-2xl border-2 cursor-pointer transition-all ${config.layout === 'weekly' ? 'border-[#FB6F92] bg-white/50 shadow-sm' : 'border-gray-200 bg-white hover:border-[#FFB3C6]'}`}
                   >
-                    <div className="h-28 bg-[#FFE5EC] rounded-xl mb-3 flex flex-col justify-between p-3 border border-[#FFC2D1]">
+                    <div className="h-28 bg-white rounded-xl mb-3 flex flex-col justify-between p-3 border border-[#FFC2D1]">
                       <div className="w-1/2 h-3 bg-[#FB6F92]/40 rounded"></div>
                       <div className="grid grid-cols-7 gap-1 h-12">
                         {[...Array(7)].map((_, i) => (
@@ -159,9 +159,9 @@ export default function ConfigurePage() {
                   {/* Dnevni raspored kartica */}
                   <div 
                     onClick={() => setConfig({ ...config, layout: 'daily' })}
-                    className={`p-5 rounded-2xl border-2 cursor-pointer transition-all ${config.layout === 'daily' ? 'border-[#FB6F92] bg-[#FFE5EC]/50 shadow-sm' : 'border-gray-200 bg-white hover:border-[#FFB3C6]'}`}
+                    className={`p-5 rounded-2xl border-2 cursor-pointer transition-all ${config.layout === 'daily' ? 'border-[#FB6F92] bg-white/50 shadow-sm' : 'border-gray-200 bg-white hover:border-[#FFB3C6]'}`}
                   >
-                    <div className="h-28 bg-[#FFE5EC] rounded-xl mb-3 flex flex-col justify-between p-3 border border-[#FFC2D1]">
+                    <div className="h-28 bg-white rounded-xl mb-3 flex flex-col justify-between p-3 border border-[#FFC2D1]">
                       <div className="w-3/4 h-3 bg-[#FB6F92]/40 rounded"></div>
                       <div className="space-y-1">
                         <div className="w-full h-2 bg-white rounded-sm"></div>
@@ -203,7 +203,7 @@ export default function ConfigurePage() {
             {currentStep === 5 && (
               <div className="space-y-4">
                 <h3 className="text-lg font-bold text-[#FB6F92]">Konačni pregled izbora</h3>
-                <div className="bg-[#FFE5EC]/50 p-6 rounded-2xl space-y-3 text-sm border border-[#FFC2D1]">
+                <div className="bg-white/50 p-6 rounded-2xl space-y-3 text-sm border border-[#FFC2D1]">
                   <p><strong>Format:</strong> {config.size}</p>
                   <p><strong>Tekst na koricama:</strong> {config.customText || "Bez unetog teksta"}</p>
                   <p><strong>Unutrašnji raspored:</strong> {config.layout === 'weekly' ? 'Nedeljni pregled' : 'Dnevni pregled'}</p>
@@ -218,7 +218,7 @@ export default function ConfigurePage() {
                 <button 
                   type="button"
                   onClick={prevStep}
-                  className="px-6 py-2.5 rounded-full border border-[#FF8FAB] text-[#FB6F92] font-semibold hover:bg-[#FFE5EC] transition-all"
+                  className="px-6 py-2.5 rounded-full border border-[#FF8FAB] text-[#FB6F92] font-semibold hover:bg-white transition-all"
                 >
                   Nazad
                 </button>

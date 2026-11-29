@@ -4,7 +4,7 @@ import Link from 'next/link';
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#FFE5EC] flex flex-col text-gray-800">
+    <div className="min-h-screen bg-white flex flex-col text-gray-800">
       {/* Navigacija */}
       <Navbar />
 
@@ -16,13 +16,13 @@ export default function Home() {
           </span>
 
           {/* Glavni naslov */}
-          <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-[#FDFBF7] leading-tight drop-shadow-sm">
+          <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-gray-900 leading-tight drop-shadow-sm">
             Kreiraj planer po <span className="text-[#FB6F92]">svojoj meri</span>
           </h1>
 
           {/* Opis u istoj boji */}
           <p className="text-lg text-[#FB6F92] font-medium max-w-2xl mx-auto">
-            Tvoj savršeni organizator čeka na tebe. Izaberi dizajn korica, prilagodi unutrašnjost i unesi inspiraciju u svoju svakodnevicu.
+            Tvoj savršeni planer čeka. Izaberi dizajn korica, prilagodi unutrašnjost i unesi inspiraciju u svoju svakodnevicu.
           </p>
 
           <div className="pt-4">

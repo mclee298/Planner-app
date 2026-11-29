@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 export default function Navbar() {
   return (
-    <header className="w-full border-b border-[#FFC2D1] bg-[#FFE5EC]/80 backdrop-blur-md sticky top-0 z-50">
+    <header className="w-full border-b border-[#FFC2D1] bg-[#FFE5EC]/90 backdrop-blur-md sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
         
         {/* LIJEVA STRANA: Logo i navigacija */}
@@ -15,12 +15,7 @@ export default function Navbar() {
 
           {/* Linkovi u istoj boji kao "svojoj meri" */}
           <nav className="hidden md:flex items-center space-x-6">
-            <Link 
-              href="/" 
-              className="text-sm font-semibold text-[#FB6F92] hover:text-[#FF8FAB] transition-colors"
-            >
-              Početak
-            </Link>
+
             <Link 
               href="/cart" 
               className="text-sm font-semibold text-[#FB6F92] hover:text-[#FF8FAB] transition-colors"
